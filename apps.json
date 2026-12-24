@@ -1,0 +1,39 @@
+{
+  "name": "照片搬家",
+  "identifier": "io.github.lazymaouse.photomover.source",
+  "subtitle": "把照片原檔傳到自己的電腦，核對無誤後從手機刪除",
+  "iconURL": "https://raw.githubusercontent.com/LAZYMAOUSE/PhotoMover/main/release/icon.png",
+  "website": "https://github.com/LAZYMAOUSE/PhotoMover",
+  "tintColor": "#266CF0",
+  "apps": [
+    {
+      "name": "照片搬家",
+      "bundleIdentifier": "io.github.photomover",
+      "developerName": "LAZYMAOUSE",
+      "subtitle": "把照片原檔傳到自己的電腦，核對無誤後從手機刪除",
+      "localizedDescription": "透過同一個 Wi-Fi 把照片與影片的原始檔傳到電腦的指定資料夾，不轉檔、不壓縮。電腦存檔後逐一核對 SHA-256，相符才會從手機刪除。需要搭配電腦端程式。",
+      "iconURL": "https://raw.githubusercontent.com/LAZYMAOUSE/PhotoMover/main/release/icon.png",
+      "tintColor": "#266CF0",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-24T04:00:00Z",
+          "localizedDescription": "第一版",
+          "downloadURL": "https://raw.githubusercontent.com/LAZYMAOUSE/PhotoMover/main/release/PhotoMover.ipa",
+          "size": 75390,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSPhotoLibraryUsageDescription": "讀取原始照片與影片傳到你的電腦，確認存好後從手機刪除。",
+          "NSLocalNetworkUsageDescription": "在同一個 Wi-Fi 上尋找並連接你的電腦。"
+        }
+      }
+    }
+  ],
+  "news": []
+}
